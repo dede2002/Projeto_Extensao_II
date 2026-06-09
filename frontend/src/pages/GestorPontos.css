@@ -1,0 +1,71 @@
+.gestor-pontos {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.gp-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.gp-topo h1 { font-size: 22px; font-weight: 700; color: #1b4332; }
+.gp-topo p  { font-size: 13px; color: #777; }
+
+.btn-novo {
+  padding: 10px 20px;
+  background: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.gp-lista { display: flex; flex-direction: column; gap: 12px; }
+
+.gp-card {
+  background: #fff;
+  border: 1px solid #d4edda;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gp-card.inativo { opacity: 0.6; background: #f9f9f9; }
+
+.gp-info { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.gp-info strong { font-size: 15px; color: #1b4332; }
+.gp-info span   { font-size: 13px; color: #666; }
+.gp-slots       { font-size: 12px; color: #52b788 !important; font-weight: 600; }
+
+.gp-acoes { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+.gp-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.gp-status.ativo   { background: #d4edda; color: #2d6a4f; }
+.gp-status.inativo { background: #f0f0f0; color: #888; }
+
+.gp-acoes button {
+  padding: 6px 14px;
+  border: 1px solid #d4edda;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 13px;
+  color: #555;
+}
+
+.estado { text-align: center; padding: 3rem; color: #777; }

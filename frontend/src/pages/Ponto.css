@@ -1,0 +1,146 @@
+.ponto-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.ponto-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .ponto-container { grid-template-columns: 1fr; }
+}
+
+.btn-voltar {
+  background: none;
+  border: none;
+  color: #2d6a4f;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.ponto-info h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1b4332;
+  margin-bottom: 6px;
+}
+
+.ponto-endereco { font-size: 14px; color: #666; margin-bottom: 8px; }
+.ponto-desc { font-size: 14px; color: #555; margin-bottom: 1.5rem; }
+
+.horarios { margin-top: 1.5rem; }
+.horarios h3 { font-size: 15px; font-weight: 700; color: #1b4332; margin-bottom: 12px; }
+
+.horario-dia {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.dia-nome {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  width: 70px;
+}
+
+.dia-slots { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.slot-badge {
+  background: #d4edda;
+  color: #2d6a4f;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.ponto-form {
+  background: #fff;
+  border: 1px solid #d4edda;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.ponto-form h2 { font-size: 18px; font-weight: 700; color: #1b4332; margin-bottom: 4px; }
+.ponto-form > p { font-size: 13px; color: #777; margin-bottom: 1.5rem; }
+
+.form-grupo { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+.form-grupo label { font-size: 13px; font-weight: 600; color: #333; }
+
+.form-grupo input,
+.form-grupo select,
+.form-grupo textarea {
+  padding: 10px 12px;
+  border: 1px solid #d4edda;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.form-grupo input:focus,
+.form-grupo select:focus,
+.form-grupo textarea:focus { border-color: #2d6a4f; }
+
+.form-linha { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.btn-enviar {
+  width: 100%;
+  padding: 13px;
+  background: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 6px;
+  transition: background 0.15s;
+}
+
+.btn-enviar:hover { background: #1b4332; }
+.btn-enviar:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.sucesso-box {
+  max-width: 480px;
+  margin: 4rem auto;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #d4edda;
+  border-radius: 16px;
+  padding: 3rem;
+}
+
+.sucesso-icon { font-size: 56px; margin-bottom: 1rem; }
+.sucesso-box h2 { font-size: 22px; color: #1b4332; margin-bottom: 8px; }
+.sucesso-box p { font-size: 14px; color: #666; margin-bottom: 1.5rem; }
+.sucesso-box button {
+  padding: 12px 24px;
+  background: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.estado { text-align: center; padding: 3rem; color: #777; }
+
+.sucesso-email {
+  font-size: 13px;
+  color: #2d6a4f;
+  background: #f0faf4;
+  border: 1px solid #d4edda;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
